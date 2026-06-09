@@ -1,3 +1,4 @@
+//AUTHORS: Rijad Gadžo and Roman Mehić
 #include <Arduino.h>
 #include <HardwareSerial.h>
 #include <driver/dac.h>
